@@ -59,4 +59,4 @@ int main()
 }
 ```
 
-A full example is available for a [Client](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/examples/client.cpp) and a [Server](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/examples/server.cpp).
+A full example is available for a [Client](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_client.cpp) and a [Server](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_server.cpp).
