@@ -1,0 +1,32 @@
+## Linux/OSX Installation from Source
+
+### Install dependencies
+
+#### Install Flatbuffers
+
+```shell
+git clone https://github.com/google/flatbuffers.git
+cd flatbuffers && mkdir build && cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make -j8 install # This might require sudo.
+```
+### Install ZeroMQ
+
+```shell
+git clone https://github.com/zeromq/libzmq.git
+cd libzmq && mkdir build && cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make -j8 install # This might require sudo.
+```
+## Build S.I.M.P.L.E
+
+```shell
+git clone git@gitlab.lrz.de:CAMP_IFL/simple.git
+cd simple && mkdir build && cd build
+cmake ..
+make -j8 install # This might require sudo.
+```
+
+#### Options
+You can add the following option to the cmake call to also build examples and tests:      
+`-DBUILD_EXAMPLES=ON -DBUILD_TESTS=ON`
