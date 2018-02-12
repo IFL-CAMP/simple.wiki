@@ -1,7 +1,7 @@
 
 #### Examples for Publisher / Subscriber
 
-The Publisher / Subscriber pattern is implemented using the classes [*Publisher*](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/include/simple/publisher.hpp) and [*Subscriber*](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/include/simple/subscriber.hpp).         
+The Publisher / Subscriber pattern is implemented using the classes [*Publisher*](https://github.com/IFL-CAMP/simple/blob/master/include/simple/publisher.hpp) and [*Subscriber*](https://github.com/IFL-CAMP/simple/blob/master/include/simple/subscriber.hpp).         
 A Publisher simply sends out messages to all Subscribers (if any) that are listening to its **ip address** and **port**.         
 Here is an example of a Publisher for messages of type **simple_msgs::Point**, it will publish 10 times to any listeners on port **5555**.        
 
@@ -55,5 +55,5 @@ Which means:
 You can change this parameter accordingly to your setup.
 
 #### Full Example
-A full example is available for a [Publisher](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/examples/publisher.cpp) and a [Subscriber](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/examples/subscriber.cpp).       
+A full example is available for a [Publisher](https://github.com/IFL-CAMP/simple/blob/master/examples/publisher.cpp) and a [Subscriber](https://github.com/IFL-CAMP/simple/blob/master/examples/subscriber.cpp).       
 The example will exchange PoseStamped messages across the localhost.
