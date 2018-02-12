@@ -2,7 +2,7 @@
 
 ##### Example for Request / Reply
 
-The Request / Reply pattern is implemented using the classes [*Client*](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/include/simple/client.hpp) and [*Server*](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/include/simple/server.hpp).          
+The Request / Reply pattern is implemented using the classes [*Client*](https://github.com/IFL-CAMP/simple/blob/master/include/simple/client.hpp) and [*Server*](https://github.com/IFL-CAMP/simple/blob/master/include/simple/server.hpp).          
 A *Client* sends a request while a *Server* will receive requests and reply with an answer.        
 In *simple*, both a request and a reply are contained in the same message.  
        
