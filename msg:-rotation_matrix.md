@@ -22,4 +22,4 @@ You can manipulate the `PoseStamped` message using its setters/getters. E.g.
 You can get a Identity matrix with:        
 `simple_msgs::RotationMatrix::Identity();`
 
-##### [Check the APIs!](https://gitlab.lrz.de/CAMP_IFL/simple/blob/fix/Readme/msgs/include/simple_msgs/rotation_matrix.h)
+##### [Check the APIs!](https://github.com/IFL-CAMP/simple/blob/master/msgs/include/simple_msgs/rotation_matrix.h)
