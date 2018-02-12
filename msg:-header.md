@@ -16,4 +16,4 @@ You can directly build a header passing the three items:
  
 or use the setters/getters of its members.
 
-##### [Check the APIs!](https://gitlab.lrz.de/CAMP_IFL/simple/blob/fix/Readme/msgs/include/simple_msgs/header.h)
+##### [Check the APIs!](https://github.com/IFL-CAMP/simple/blob/master/msgs/include/simple_msgs/header.h)
