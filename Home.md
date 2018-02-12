@@ -6,7 +6,7 @@ Building *simple* from source is... simple!
 
 Here are the steps to do so, including the necessary dependencies, just be sure to have:
 - a **C++11 compiler** (gcc 4.8+, clang 3.3+, VS2015+)
-- **CMake 3.5+**       
+- **CMake 3.3+**       
 
 [Build on Windows](./install:-windows)        
 [Build on Linux / OSX](./install:-linux)
