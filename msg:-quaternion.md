@@ -19,4 +19,4 @@ You can manipulate the `QuaternionStamped` message using its setters/getters. E.
 
 **Note**: `simple`sends the message that you create, you are responsible to check if the sent quaternion is valid/normalized.
 
-##### [Check the APIs!](https://gitlab.lrz.de/CAMP_IFL/simple/blob/fix/Readme/msgs/include/simple_msgs/quaternion.h)
+##### [Check the APIs!](https://github.com/IFL-CAMP/simple/blob/master/msgs/include/simple_msgs/quaternion.h)
