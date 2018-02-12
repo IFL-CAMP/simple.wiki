@@ -22,4 +22,4 @@ You can manipulate the `PoseStamped` message using its setters/getters. E.g.
 
 **Note**: `simple`sends the message that you create, you are responsible to check if the sent pose is valid.
 
-##### [Check the APIs!](https://gitlab.lrz.de/CAMP_IFL/simple/blob/fix/Readme/msgs/include/simple_msgs/pose.h)
+##### [Check the APIs!](https://github.com/IFL-CAMP/simple/blob/master/msgs/include/simple_msgs/pose.h)
