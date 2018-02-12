@@ -53,7 +53,7 @@ Some common messages are already provided and live under _simple_msgs_:
 
 - [Bool, Int, Float, Double, String](./msg:-basics)
 - [Header](./msg:-header)
-- [Point, PointStamped](./msg:-position)
+- [Point, PointStamped](./msg:-point)
 - [Quaternion, QuaternionStamped](./msg:-quaternion)
 - [Pose, PoseStamped](./msg:-pose)
 - [RotationMatrix, RotationMatrixStamped](./msg:-rotation_matrix)
