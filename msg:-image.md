@@ -17,9 +17,9 @@ The image data is **templated**, such that it can be `uint8`, `int16` (short), `
 
 We provide an example that shows how to send/receive simple_msgs::Image using **OpenCV** to read the images to send and to show them after receiving them:
 
-[Image Publisher](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/examples/src/example_image_publisher.cpp)         
-[Image Subscriber](https://gitlab.lrz.de/CAMP_IFL/simple/blob/master/examples/src/example_image_subscriber.cpp)
+[Image Publisher](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_image_publisher.cpp)         
+[Image Subscriber](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_image_subscriber.cpp)
 
 You can turn on the appropriate CMake flag to also build this examples, that requires **OpenCV** to be installed on your system.
 
-##### [Check the APIs!](https://gitlab.lrz.de/CAMP_IFL/simple/blob/fix/Readme/msgs/include/simple_msgs/image.hpp)
+##### [Check the APIs!](https://github.com/IFL-CAMP/simple/blob/master/msgs/include/simple_msgs/image.hpp)
