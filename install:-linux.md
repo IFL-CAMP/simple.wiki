@@ -21,7 +21,7 @@ make -j8 install # This might require sudo.
 ## Build S.I.M.P.L.E
 
 ```shell
-git clone git@gitlab.lrz.de:CAMP_IFL/simple.git
+git clone https://github.com/IFL-CAMP/simple.git
 cd simple && mkdir build && cd build
 cmake ..
 make -j8 install # This might require sudo.
