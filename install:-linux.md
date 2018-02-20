@@ -23,7 +23,7 @@ make -j8 install # This might require sudo.
 ```shell
 git clone https://github.com/IFL-CAMP/simple.git
 cd simple && mkdir build && cd build
-cmake ..
+cmake -DCMAKE_BUILD_TYPE=Release ..
 make -j8 install # This might require sudo.
 ```
 
