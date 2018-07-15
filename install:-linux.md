@@ -15,7 +15,7 @@ make -j8 install # This might require sudo.
 ```shell
 git clone https://github.com/zeromq/libzmq.git
 cd libzmq && mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release ..
+cmake -DCMAKE_BUILD_TYPE=Release -DENABLE_CURVE=OFF -DZMQ_BUILD_TESTS=OFF ..
 make -j8 install # This might require sudo.
 ```
 ## Build S.I.M.P.L.E
