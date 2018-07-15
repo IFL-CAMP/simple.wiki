@@ -18,6 +18,9 @@ cd libzmq && mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release -DENABLE_CURVE=OFF -DZMQ_BUILD_TESTS=OFF ..
 make -j8 install # This might require sudo.
 ```
+Why that *-DENABLE_CURVE=OFF*? Have a look in [here](/IFL-CAMP/simple/issues/24).
+
+
 ## Build S.I.M.P.L.E
 
 ```shell
