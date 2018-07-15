@@ -12,7 +12,7 @@ A `simple_msgs::Header` contains:
 
 You can directly build a header passing the three items:  
      
-`simple_msgs::Header my_header(0, "root", 1000.0);`      
+`simple_msgs::Header my_header{0, "root", 1000.0};`      
  
 or use the setters/getters of its members.
 
