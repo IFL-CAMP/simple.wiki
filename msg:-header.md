@@ -6,7 +6,7 @@ This is the same concept extensively used in **ROS**.
 
 A `simple_msgs::Header` contains:
 
-- a sequence_number (int): this is usually increasing for each message that is being sent.
+- a sequence_number (int): typically used to describe the sequence of messages sent or received.
 - a frame_id (string): this is usually the name of the reference frame this message refers to (e.g. a Pose is linked to a certain reference frame).
 - a timestamp (long long): defines when the message is generated (usually time from epoch).
 
