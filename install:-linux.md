@@ -32,4 +32,4 @@ make -j8 install # This might require sudo.
 
 #### Options
 You can add the following option to the cmake call to also build examples and tests:      
-`-DBUILD_EXAMPLES=ON -DBUILD_TESTS=ON`
+`-DSIMPLE_BUILD_EXAMPLES=ON -DSIMPLE_BUILD_TESTS=ON`
