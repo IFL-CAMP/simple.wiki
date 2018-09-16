@@ -39,7 +39,7 @@ You can specify another install directory changing the `CMAKE_INSTALL_PREFIX` va
 
 ### Build and Install S.I.M.P.L.E.
 
-1. `git clone https://gitlab.lrz.de/CAMP_IFL/simple.git`
+1. `git clone https://github.com/IFL-CAMP/simple.git`
 2. Create a *build* folder wherever you prefer.
 3. From the CMake GUI, select *simple* folder as source and the *build* folder as the destination.      
 Hit *Configure* and select the right generator for your machine.     
