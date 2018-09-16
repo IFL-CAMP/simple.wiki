@@ -45,7 +45,7 @@ You can specify another install directory changing the `CMAKE_INSTALL_PREFIX` va
 Hit *Configure* and select the right generator for your machine.     
 E.g. `"Visual Studio 14 2015 Win64"` or `"Visual Studio 15 2017 Win64"`.       
 Flatbuffers and ZeroMQ should be automatically found.
-4. Press `Configure` until everything is not red, then `Genereate`.
+4. Press `Configure` until everything is not red, then `Generate`.
 5. Open the VS solution that was generated in that folder.      
 **You need to run Visual Studio as Admin!**      
 6. Build the BUILD_ALL project and then the INSTALL project.
