@@ -24,9 +24,9 @@ Here is the example with a **simple_msgs::Point** sent as request and sent back 
 ```cpp
 int main()
 {
-  simple_msgs::Point p(5.0, 6.0, 7.0);
+  simple_msgs::Point p{5.0, 6.0, 7.0};
 
-  simple::Client<simple_msgs::Point> client("tcp://IP_ADDRESS:5555");
+  simple::Client<simple_msgs::Point> client{"tcp://IP_ADDRESS:5555"};
 
   for (auto i = 0; i < 10; ++i)
   {
@@ -55,7 +55,7 @@ void example_callback(simple_msgs::Point& p)
 
 int main()
 {
-  simple::Server<simple_msgs::Point> server("tcp://*:5555", example_callback);
+  simple::Server<simple_msgs::Point> server{"tcp://*:5555", example_callback};
 }
 ```
 
