@@ -7,8 +7,8 @@ Here is an example of a Publisher for messages of type **simple_msgs::Point**, i
 
 ```cpp
 int main() {
-  simple_msgs::Point my_point(1.0, 2.0, 3.0);
-  simple::Publisher<simple_msgs::Point> publisher("tcp://*:5555");   
+  simple_msgs::Point my_point{1.0, 2.0, 3.0};
+  simple::Publisher<simple_msgs::Point> publisher{"tcp://*:5555"};   
   for (auto i = 0; i < 10; ++i) {
     publisher.publish(my_point);
   }
@@ -39,7 +39,7 @@ void example_callback(const simple_msgs::Point& p)
 
 int main()
 {
-  simple::Subscriber<simple_msgs::Point> subscriber("tcp://127.0.0.1:5555", example_callback);
+  simple::Subscriber<simple_msgs::Point> subscriber{"tcp://127.0.0.1:5555", example_callback};
 }
 ```
 
