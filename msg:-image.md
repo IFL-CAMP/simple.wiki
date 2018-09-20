@@ -5,7 +5,7 @@ A simple_msgs::Image represent a 2D or 3D image/volume. It contains the followin
 - a `simple_msgs::Pose`: so that the image can be located in a 3D space **[origin]**.
 - a `simple_msgs::Header`: so that the image location refers to a reference frame and it is stamped **[header]**.
 - a `string` defining the image encoding **[encoding]**.
-- the image resolution, defined as 3 `double`s **[resX, resY, resZ]**.
+- the pixel spacing, defined as 3 `double`s **[spacing_x, spacing_y, spacing_z]**.
 - the image dimensions, defined as 3 `integer`s **[widht, height, depth]**.
 - the size in bytes of the image data **[image_data]**.
 - the image data itself **[data]**.
