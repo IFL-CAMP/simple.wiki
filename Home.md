@@ -35,11 +35,11 @@ A static version of *simple* is also provided, we recommend Windows users to use
 find_package(simple REQUIRED)         
 target_link_libraries(YourTargetName simple::simple-static)      
 ```
-Such that you won't need to copy around *dll* files of *simple* and its dependencies.
+Such that you won't need to copy around any *dll* file.
 
 #### Examples
 
-We provide some examples on how to send/receive data using simple. You can build the examples turning the corresponding CMake flag **BUILD_EXAMPLES**.
+We provide some examples on how to send/receive data using simple. You can build the examples turning the corresponding CMake flag **SIMPLE_BUILD_EXAMPLES**.
 
 [Publisher / Subscriber ](./example:-pubsub)         
 [Request / Reply ](./example:-reqrep)
