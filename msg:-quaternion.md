@@ -17,6 +17,6 @@ You can manipulate the `QuaternionStamped` message using its setters/getters. E.
 
 `my_quaternionstamped.getQuaternion.setW(-1.0);`
 
-**Note**: `simple`sends the message that you create, you are responsible to check if the sent Quaternion is valid/normalized.
+**Note**: `simple` sends the message that you create, you are responsible to check if the sent Quaternion is valid/normalized.
 
 ##### [Check the APIs!](https://github.com/IFL-CAMP/simple/blob/master/msgs/include/simple_msgs/quaternion.h)
