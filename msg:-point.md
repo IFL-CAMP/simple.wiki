@@ -8,9 +8,9 @@ A `simple_msgs::PointStamped` message is a `Point` + `Header`:
 In code:
 
 ```
-simple_msgs::Header my_header(0, "root", 1.0);
-simple_msgs::Point my_point(1.0, 2.0, 3.0);
-simple_msgs::PointStamped my_pointstamped(my_header, my_point)
+simple_msgs::Header my_header{0, "root", 1.0};
+simple_msgs::Point my_point{1.0, 2.0, 3.0};
+simple_msgs::PointStamped my_pointstamped{my_header, my_point}
 ```
 
 You can manipulate the `PointStamped` message using its setters/getters. E.g.
