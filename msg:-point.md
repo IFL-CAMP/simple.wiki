@@ -3,7 +3,7 @@
 `simple_msgs::Point` messages represent a 3D position in space: X, Y, Z.
 
 A `simple_msgs::PointStamped` message is a `Point` + `Header`:        
- the rotation can then be linked to a reference frame defined by `Header.frame_id` and their timestamp can be stored in `Header.timestamp`.
+ the position can then be linked to a reference frame defined by `Header.frame_id` and its timestamp can be stored in `Header.timestamp`.
 
 In code:
 
