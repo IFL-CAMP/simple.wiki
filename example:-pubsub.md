@@ -56,4 +56,4 @@ You can change this parameter accordingly to your setup.
 
 #### Full Example
 A full example is available for a [Publisher](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_publisher.cpp) and a [Subscriber](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_subscriber.cpp).       
-The example will exchange PoseStamped messages across the localhost.
+The example will exchange PoseStamped messages over the localhost.
