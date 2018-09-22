@@ -43,7 +43,7 @@ int main()
 }
 ```
 
-To construct a Subscriber we used a string and pointed to the callback function. In this case we used:      
+To construct a Subscriber we used a string and the callback function. In this case we used:      
        
 `tcp://127.0.0.1:5555`
 
@@ -53,6 +53,19 @@ Which means:
 - Connect to a Publisher listening on port `5555`.
 
 You can change this parameter accordingly to your setup.
+
+**The callback function:**       
+in this small example is just a global function, but it can be anything that binds to an `std::function`, that is a global function, a lamba function, a class member function, etc.       
+For example, if you want to pass a class member function you would need to write something similar to:   
+```cpp
+class MyClass {
+    MyClass(const std::string& address) subscriber_{address, std::bind(&MyClass::memberCallback, this, std::placeholders::_1)} {}
+    void memberCallback(const simple_msgs::Point& received_point) { ... }
+private:
+    simple::Subscriber<simple_msgs::Point> subscriber_;
+};    
+```
+
 
 #### Full Example
 A full example is available for a [Publisher](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_publisher.cpp) and a [Subscriber](https://github.com/IFL-CAMP/simple/blob/master/examples/src/example_subscriber.cpp).       
