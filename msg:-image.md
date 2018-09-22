@@ -6,8 +6,9 @@ A simple_msgs::Image represent a 2D or 3D image/volume. It contains the followin
 - a `simple_msgs::Header`: so that the image location refers to a reference frame and it is stamped **[header]**.
 - a `string` defining the image encoding **[encoding]**.
 - the pixel spacing, defined as 3 `double`s **[spacing_x, spacing_y, spacing_z]**.
-- the image dimensions, defined as 3 `integer`s **[widht, height, depth]**.
-- the size in bytes of the image data **[image_data]**.
+- the image dimensions, defined as 3 `int32`s **[widht, height, depth]**.
+- the size in bytes of the image data as `int64` **[image_data]**.
+- the number of channels of the image as `int16` **[num_channels]**.
 - the image data itself **[data]**.
 
 :exclamation: 
