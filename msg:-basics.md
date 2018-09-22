@@ -6,28 +6,28 @@ Their interfaces are straightforward:
 
 ### Bool
 ```c++
-simple_msgs::Bool my_bool(); // Default ctor initializes with 'false'.
+simple_msgs::Bool my_bool; // Default ctor initializes with 'false'.
 my_bool.set(true); // Set the bool to true.
 auto current_value = my_bool.get(); // correct_value is now true.
 ```
 
 ### Int
 ```c++
-simple_msgs::Int my_int(5); // Initialize the Int to 5.
+simple_msgs::Int my_int{5}; // Initialize the Int to 5.
 my_int.set(10); // Set the Int to 10.
 auto current_value = my_int.get() // current_value is 10.
 ```
 
 ### Float
 ```c++
-simple_msgs::Float my_float(); // Initialize the Float to 0.0.
+simple_msgs::Float my_float; // Initialize the Float to 0.0.
 my_float.set(2.5); // Set the Int to 2.5.
 auto current_value = my_float.get() // current_value is 2.5.
 ```
 
 ### Double
 ```c++
-simple_msgs::Double my_double(1.0); // Initialize the Double to 1.0.
+simple_msgs::Double my_double{1.0}; // Initialize the Double to 1.0.
 my_double.set(55.0); // Set the Int to 55.0.
 auto current_value = my_double.get() // current_value is 55.0.
 ```
