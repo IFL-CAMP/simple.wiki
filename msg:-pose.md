@@ -10,16 +10,16 @@ A `simple_msgs::PoseStamped` message is a `Pose` + `Header`:
 In code:
 
 ```
-simple_msgs::Header my_header(0, "root", 1.0);
-simple_msgs::Point my_point(1.0, 3.0, 2.0)
-simple_msgs::Quaternion my_quaternion(0.0, 0.0, 0.0, 1.0);
-simple_msgs::PoseStamped my_posestamped(my_header, simple_msgs::Pose(my_point, my_quaternion));
+simple_msgs::Header my_header{0, "root", 1.0};
+simple_msgs::Point my_point{1.0, 3.0, 2.0};
+simple_msgs::Quaternion my_quaternion{0.0, 0.0, 0.0, 1.0};
+simple_msgs::PoseStamped my_posestamped{my_header, simple_msgs::Pose{my_point, my_quaternion}};
 ```
 
 You can manipulate the `PoseStamped` message using its setters/getters. E.g.
 
 `my_posestamped.getPose.getPosition.setX(0.0);`
 
-**Note**: `simple`sends the message that you create, you are responsible to check if the sent pose is valid.
+**Note**: `simple` sends the message that you create, you are responsible to check if the sent pose is valid.
 
 ##### [Check the APIs!](https://github.com/IFL-CAMP/simple/blob/master/msgs/include/simple_msgs/pose.h)
