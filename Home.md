@@ -57,6 +57,7 @@ Some common messages are already provided and live under _simple_msgs_:
 - [Quaternion, QuaternionStamped](./msg:-quaternion)
 - [Pose, PoseStamped](./msg:-pose)
 - [RotationMatrix, RotationMatrixStamped](./msg:-rotation_matrix)
+- [Transform, TransformStamped](./msg:-transform)
 - [Image](./msg:-image)
 
 Stamped messages contain the base data plus a Header.
