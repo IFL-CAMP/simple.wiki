@@ -20,6 +20,14 @@ make -j8 install # This might require sudo.
 ```
 Why that *-DENABLE_CURVE=OFF*? Have a look in [here](/IFL-CAMP/simple/issues/24).
 
+### Install cppzmq
+
+```shell
+git clone https://github.com/zeromq/cppzmq.git
+cd cppzmq && mkdir build && cd build
+cmake -DCMAKE_BUILD_TYPE=Release ..
+make -j8 install # This might require sudo.
+```
 
 ## Build S.I.M.P.L.E
 
