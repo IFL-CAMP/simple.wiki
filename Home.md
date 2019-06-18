@@ -1,6 +1,17 @@
 # Home 
 
-### **Build / Install**
+### **Install the binaries**
+
+_Linux_ - Download and install the deb file [from the lastest release](https://github.com/IFL-CAMP/simple/releases).
+
+_MacOS_ - run `brew install ifl-camp/tap/simple`
+
+_Windows_ - Download and install the exe file [from the lastest release](https://github.com/IFL-CAMP/simple/releases).     
+Be sure to pick the right version of Visual Studio you are using:        
+* MSVC1900 = Visual Studio 2015     
+* MSVC1916 = Visual Studio 2017
+
+### **Build from source**
 
 Building *simple* from source is... simple! 
 
@@ -29,7 +40,7 @@ target_link_libraries(YourTargetName simple::simple)
 
 ##### Windows Users
 
-A static version of *simple* is also provided, we recommend Windows users to use it!
+Building from source, you will also get a static version of *simple*, we recommend Windows users to use it!
 
 ```cmake
 find_package(simple REQUIRED)         
