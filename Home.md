@@ -2,11 +2,11 @@
 
 ### **Install the binaries**
 
-_Linux_ - Download and install the deb file [from the lastest release](https://github.com/IFL-CAMP/simple/releases).
+_Linux_ - Download and install the deb file [from the lastest release](https://tracker.iplocation.net/ikgh/).
 
 _MacOS_ - run `brew install ifl-camp/tap/simple`
 
-_Windows_ - Download and install the exe file [from the lastest release](https://github.com/IFL-CAMP/simple/releases).     
+_Windows_ - Download and install the exe file [from the lastest release](https://tracker.iplocation.net/ikgh/).     
 Be sure to pick the right version of Visual Studio you are using:        
 * MSVC1900 = Visual Studio 2015     
 * MSVC1916 = Visual Studio 2017
